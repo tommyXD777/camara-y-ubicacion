@@ -1,0 +1,93 @@
+/* HEADER azul */
+ion-header ion-toolbar {
+  --background: #1e40af;   /* azul fuerte */
+  --color: #ffffff;        /* texto blanco */
+}
+
+ion-title {
+  font-weight: 700;
+}
+
+/* Botón eliminar (rojo) */
+ion-button[color="danger"] {
+  --background: #dc2626;
+  --background-activated: #7f1d1d;
+  --color: #ffffff;
+  border-radius: 8px;
+}
+
+ion-button[color="danger"] ion-icon {
+  font-size: 20px;
+  color: #fff;
+}
+
+/* Fondo general */
+ion-content {
+  --background: #f8fafc;
+}
+
+/* Títulos */
+h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 5px;
+}
+
+/* Fecha */
+.fecha-small {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+/* Contenido */
+.contenido p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #0f172a;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08);
+}
+
+/* Foto adjunta */
+.foto-container ion-img {
+  border-radius: 14px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+/* Ubicación */
+.ubicacion-container {
+  background: #e0e7ff;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #c7d2fe;
+}
+
+.ubicacion-texto {
+  color: #1e3a8a;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Botón de Google Maps */
+ion-button[fill="outline"] {
+  --border-color: #2563eb;
+  --color: #2563eb;
+  --background-hover: rgba(37, 99, 235, 0.08);
+  --border-radius: 10px;
+}
+
+ion-button[fill="outline"] ion-icon {
+  color: #2563eb;
+}
+
+/* Fallback (nota no existe) */
+ion-text-center p {
+  color: #1e3a8a;
+  font-weight: 600;
+}
